@@ -1,17 +1,16 @@
 Video link: https://youtu.be/GUUNqtdLAlM?is=igPpEual8bETEi9l
+
 What I Did
+
 Luo Rong and I made May It Stay, an online game for two people who are far apart. Stones we saw in Bath inspired us to turn stacking stones into a way of making wishes for each other.
 One player moves each stone up and down, while the other moves it left and right. When both players put their palms together, the stone drops. We hope the stones stay balanced, the wishes stay alive and the players stay close.
 My Role
-
 I designed the layout of every screen in the game. I chose where to put the pictures, text and buttons. I also drew the cover, the Stone Guide book and three of the four scenes.
-
 I used JavaScript to make the buttons work. Players can click the title to enter the game, choose a place on the map and open the Stone Guide to read about each stone. I also added the buttons to turn the pages, go back, start the game and play again. I tested all four scenes and adjusted the ground level in each one so the stones landed where the ground appeared in the drawing.
 
 How We Used AI
 
 We used AI to help us write two parts of the game code. The first part used ml5.js HandPose to track each player’s index finger and check when they put their palms together. The second part used Matter.js to make the stones fall and control how they moved when they hit each other.
-
 I also used ChatGPT to translate some words from Chinese into English. AI showed me how to use cloudflared to create a link so someone in another place could join my game.
 
 How to Run the Game
