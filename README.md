@@ -1,3 +1,4 @@
+Video link: https://youtu.be/ueTlNRDTJs4?is=klGpNSGpJzhgO0Xp
 What I Did
 Luo Rong and I made May It Stay, an online game for two people who are far apart. Stones we saw in Bath inspired us to turn stacking stones into a way of making wishes for each other.
 One player moves each stone up and down, while the other moves it left and right. When both players put their palms together, the stone drops. We hope the stones stay balanced, the wishes stay alive and the players stay close.
