@@ -1,5 +1,8 @@
 Video link: https://youtu.be/GUUNqtdLAlM?is=igPpEual8bETEi9l
 
+Project Summary：
+Luo Rong and I made an online game for two people who are far apart. Stones we saw in Bath gave us the idea of stacking stones to make wishes for each other. One player moves a stone up and down, while the other moves it left and right. When both players put their palms together, the stone drops. We used ml5.js to track hand movements and Matter.js to make the stones fall and stack up. Next, I want to add a timer so players can try to beat their best time together.
+
 What I Did
 
 Luo Rong and I made May It Stay, an online game for two people who are far apart. Stones we saw in Bath inspired us to turn stacking stones into a way of making wishes for each other.
